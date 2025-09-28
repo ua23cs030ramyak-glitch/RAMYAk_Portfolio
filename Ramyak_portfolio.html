@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title> My Portfolio </title>
+<style>
+body {
+  font-family: Times New Roman;
+  line-height: 1.6;
+  font-size:16px;
+  background:aliceblue;
+}
+
+header {
+  background: #2e86de;
+  color: white;
+  padding: 2rem;
+  text-align: center;
+}
+
+section {
+  padding: 1.5rem;
+  background: white;
+  margin: 1rem;
+  border-radius: 10px;
+}
+
+form input, form textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 0.5rem 0;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+button {
+  padding: 10px 15px;
+  background-color: #2e86de;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #1b4f72;
+}
+
+footer {
+  text-align: center;
+  padding: 1rem;
+  background: #333;
+  color: white;
+}
+table {
+      width: 80%;
+      border-collapse: collapse;
+      margin: auto;
+      background: white;
+    }
+    th, td {
+      border: 2px solid black;
+      padding: 10px;
+      text-align: center;
+    }
+    th {
+      background-color: #2e86de;
+      color: white;
+    }
+    td {
+      font-size: 16px;
+    }
+</style>
+<script type="text/javascript">
+function onlk_fun() {
+  alert("Thank you! Your message has been received.");
+}
+
+
+</script>
+</head>
+<body>
+  <header>
+    <h1>Ramya K</h1>
+    <p>Computer Science Graduate</p>
+  </header>
+
+  <section id="self">
+    <h2>Myself</h2>
+    <p>I am a B.Sc. Computer Science graduate with skills in python programming, problem-solving, and software development. I enjoy building projects and learning new technologies.</p>
+  </section>
+
+<section id="Academics">
+    <h2>Academic Qualifications</h2>
+   <table>
+  <tr>
+    <th>Class / Degree</th>
+    <th>School / College / University</th>
+    <th>Year</th>
+    <th>Percentage / CGPA</th>
+    <th>Notes</th>
+  </tr>
+  <tr>
+    <td>10th Standard</td>
+    <td>Holy Redeemer Girls Higher Secondary School</td>
+    <td>2021</td>
+    <td>-</td>
+    <td>Board exams not conducted due to COVID-19</td>
+  </tr>
+  <tr>
+    <td>11th Standard</td>
+    <td>Holy Redeemer Girls Higher Secondary School</td>
+    <td>2022</td>
+    <td>79%</td>
+    <td>-</td>
+  </tr>
+  <tr>
+    <td>12th Standard</td>
+    <td>Holy Redeemer Girls Higher Secondary School</td>
+    <td>2023</td>
+    <td>84%</td>
+    <td>Scored 100 in Computer Science</td>
+  </tr>
+  <tr>
+    <td>B.Sc. Computer Science</td>
+    <td>SEETHALAKSHMI RAMASWAMI COLLEGE (Autonomous)</td>
+    <td>Ongoing (4 semesters completed)</td>
+    <td>85%</td>
+    <td>2 semesters remaining</td>
+  </tr>
+</table>
+
+  </section>
+
+ <section id="Courses">
+  <h2>COURSES</h2>
+  <ul>
+    <li>Completed <span class="event-name">Web Designing Course</span></li>
+    <li>Completed <span class="event-name">Diploma in Information Technology</span></li>
+    <li>Completed internships at  <span class="event-name"> Livewire Trichy</span> and <span class="event-name">BHEL Trichy</span></li>
+    <li>Participated in multiple <span class="event-name">workshops and training sessions</span></li>
+  </ul>
+</section>
+
+<section id="skill">
+  <h2>TECHICAL SKILL</h2>
+  <ul>
+    <li>Programming in Python , java .</li>
+    <li>Basic designing on Canva,html and css</li>
+    <li>Java script,Power Point,Excel</li>
+  </ul>
+</section>
+
+  <section id="projects">
+  <h2>Projects</h2>
+  <ul>
+    <li><strong>Chatbot Trichy</strong> – A Python-based program used as a guide for tourists.</li>
+    <li><strong>Python Quiz GUI</strong> – A Python project implementing a basic quiz application with a graphical interface.</li>
+    <li><strong>To-Do List</strong> – A simple application to manage tasks and mark them as done.</li>
+  </ul>
+</section>
+
+  <section id="achievements-box">
+  <h2>Achievements</h2>
+  <ul>
+    <li>Scored 100 in Computer Science in 12th Board Exam, Tamil Nadu (2022)</li>
+    <li><b>1st Place</b> - Paper Presentation, SRM College Tech-a-thon 25'</li>
+    <li><b>1st Place</b> - Paper Presentation, Seethalakshmi Ramaswami College Intercollegiate</li>
+    <li><b>2nd Place</b> - Quiz Bee 2024</li>
+    <li><b>3rd Place</b> - Quiz Bee 2023</li>
+    <li><b>2nd Place</b> - Artware 2025 pinnaval to pinakal</span></li>
+    <li><b>2nd Place</b> - Paper Presentation, Sri Ramakrishna College of Engineering, Perambalur – Techgyan</li>
+    <li><b>3rd Place</b>  - Tamil Speech Competition</span>; received prize from Education Minister</li>
+    <li><b>1st Place</b> - Edulucate Competition in Hindi</li>
+    <li>Union Member, Seethalakshmi Ramaswami College</li>
+  </ul>
+</section>
+
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <form onsubmit="onlk_fun()">
+      <input type="text" placeholder="Your Name" required/>
+      <input type="email" placeholder="Your Email" required />
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+
+  <footer>
+    <p>&copy; 2025 Ramya K</p>
+  </footer>
+</body>
+</html>
